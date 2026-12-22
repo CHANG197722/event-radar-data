@@ -1,0 +1,32 @@
+name: Update North Taiwan Events
+
+on:
+  schedule:
+    # 每天台灣時間凌晨 04:00 (UTC 20:00) 自動執行一次
+    - cron: '0 20 * * *'
+  workflow_dispatch: # 允許手動一鍵觸發
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run event crawler
+        run: python fetch_events.py
+
+      - name: Commit and push updated events.json
+        run: |
+          git config --global user.name "EventRadar-Bot"
+          git config --global user.email "bot@eventradar.local"
+          git add events.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto update events.json" && git push)
