@@ -1,0 +1,60 @@
+{
+  "updatedAt": "2026-12-22 15:30",
+  "events": [
+    {
+      "id": "1",
+      "title": "大型演唱會（散場高峰 - 預估 1.2 萬人）",
+      "venue": "臺北小巨蛋",
+      "city": "台北",
+      "endTime": "22:30",
+      "crowdLevel": "爆量",
+      "queryAddress": "臺北小巨蛋",
+      "lat": 25.0513,
+      "lng": 121.5501
+    },
+    {
+      "id": "2",
+      "title": "國際大型展覽閉館（下班車流 + 離場人潮）",
+      "venue": "南港展覽館 1 館",
+      "city": "台北",
+      "endTime": "18:00",
+      "crowdLevel": "高",
+      "queryAddress": "南港展覽館1館",
+      "lat": 25.0566,
+      "lng": 121.6177
+    },
+    {
+      "id": "3",
+      "title": "夜間大型市集 / 點燈活動",
+      "venue": "新北市民廣場",
+      "city": "新北",
+      "endTime": "22:00",
+      "crowdLevel": "爆量",
+      "queryAddress": "新北市政府市民廣場",
+      "lat": 25.0124,
+      "lng": 121.4657
+    },
+    {
+      "id": "4",
+      "title": "港區夜間展演活動",
+      "venue": "基隆海洋廣場",
+      "city": "基隆",
+      "endTime": "21:30",
+      "crowdLevel": "中",
+      "queryAddress": "基隆海洋廣場",
+      "lat": 25.1317,
+      "lng": 121.7418
+    },
+    {
+      "id": "5",
+      "title": "職棒賽事 / 大型音樂會散場",
+      "venue": "樂天桃園棒球場",
+      "city": "桃園",
+      "endTime": "21:45",
+      "crowdLevel": "爆量",
+      "queryAddress": "樂天桃園棒球場",
+      "lat": 25.0011,
+      "lng": 121.2017
+    }
+  ]
+}
