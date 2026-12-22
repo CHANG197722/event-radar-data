@@ -1,16 +1,4 @@
 {
-  "updatedAt": "2026-12-22 09:10",
-  "events": [
-    {
-      "id": "6b05c4cd26b3245efc75386e",
-      "title": "狂美十週年系列音樂會《展覽會之畫》",
-      "venue": "國家音樂廳",
-      "city": "台北",
-      "endTime": "21:30",
-      "crowdLevel": "中",
-      "queryAddress": "國家音樂廳",
-      "lat": 25.0478,
-      "lng": 121.517
-    }
-  ]
+  "updatedAt": "2026-12-23 03:17",
+  "events": []
 }
